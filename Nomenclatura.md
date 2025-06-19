@@ -1,6 +1,4 @@
-# Padrões de nomenclatura 
-
-### Repositórios 
+## Repositórios 
 
 O padrão de nomenclatura vai sempre seguir a seguinte estrutura, exceto para repositórios de microserviços:
 
